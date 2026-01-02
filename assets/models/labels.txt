@@ -1,0 +1,11 @@
+0 book
+1 bottle
+2 scissor
+3 cup
+4 pencil
+5 spoon
+6 chair
+7 shoe
+8 ball
+9 toothbrush
+

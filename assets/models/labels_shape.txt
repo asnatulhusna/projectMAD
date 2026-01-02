@@ -1,0 +1,10 @@
+0 circle
+1 square
+2 rectangle
+3 triangle 
+4 oval
+5 cylinder
+6 cone
+7 octagon
+8 star
+9 diamond
